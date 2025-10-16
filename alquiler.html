@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRent S.A.S. - Alquiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AutoRent S.A.S.</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="vehiculos.html">Vehículos</a></li>
+                <li><a href="alquiler.html">Alquiler</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="form-alquiler">
+            <h2>Solicitud de Alquiler</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+                
+                <label for="tipo-vehiculo">Tipo de Vehículo:</label>
+                <select id="tipo-vehiculo" name="tipo-vehiculo" required>
+                    <option value="">Seleccione</option>
+                    <option value="sedan">Sedán</option>
+                    <option value="suv">SUV</option>
+                    <option value="camioneta">Camioneta</option>
+                    <option value="compacto">Compacto</option>
+                </select>
+                
+                <label for="fecha-alquiler">Fecha de Alquiler:</label>
+                <input type="date" id="fecha-alquiler" name="fecha-alquiler" required>
+                
+                <label for="fecha-devolucion">Fecha de Devolución:</label>
+                <input type="date" id="fecha-devolucion" name="fecha-devolucion" required>
+                
+                
+                <button type="submit">Alquilar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 AutoRent S.A.S. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
